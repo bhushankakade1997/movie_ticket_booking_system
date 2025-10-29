@@ -1,0 +1,53 @@
+{
+  "info": {
+    "name": "MovieBookingSystem",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "item": [
+    {
+      "name": "Register",
+      "request": {
+        "method": "POST",
+        "body": {
+          "mode": "raw",
+          "raw": "{\"username\":\"user1\",\"password\":\"pass\"}"
+        },
+        "url": {
+          "raw": "http://localhost:8080/api/auth/register"
+        }
+      }
+    },
+    {
+      "name": "Login",
+      "request": {
+        "method": "POST",
+        "body": {
+          "mode": "raw",
+          "raw": "{\"username\":\"user1\",\"password\":\"pass\"}"
+        },
+        "url": {
+          "raw": "http://localhost:8080/api/auth/login"
+        }
+      }
+    },
+    {
+      "name": "Book",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "X-USER",
+            "value": "2"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\"showId\":1,\"seatNumbers\":[\"A1\",\"A2\"],\"promo\":\"FREE1\"}"
+        },
+        "url": {
+          "raw": "http://localhost:8080/api/book"
+        }
+      }
+    }
+  ]
+}
